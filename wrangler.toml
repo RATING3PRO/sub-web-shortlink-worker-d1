@@ -1,0 +1,30 @@
+name = "sub-web-shortlink-worker-d1"
+main = "src/index.ts"
+compatibility_date = "2025-01-09"
+compatibility_flags = [ "nodejs_compat" ]
+keep_vars = true
+
+# Variables - configure in Cloudflare Dashboard -> Settings -> Variables
+# [vars]
+# ROOT_REDIRECT       = "https://github.com/cmliu/sub-web-modify"
+# FALLBACK_URL        = "https://github.com/cmliu/sub-web-modify"
+# TURNSTILE_SITE_KEY  = "your-site-key"          # optional, only for /c page
+# ALLOW_PUBLIC_API    = "1"                       # 1 = allow public /short, 0 = require X-API-KEY
+# ALLOWED_ORIGINS     = "*"                       # CORS origin allowlist, comma-separated
+
+# Secrets (encrypt) - configure in Cloudflare Dashboard
+# ADMIN_PASSWORD
+# TURNSTILE_SECRET_KEY                            # optional, only for /c page
+# API_KEY                                          # optional, used when ALLOW_PUBLIC_API != "1"
+# TG_BOT_TOKEN                                     # optional, for telegram notifications
+# TG_CHAT_ID                                       # optional, for telegram notifications
+
+# D1 Database Binding - configure in Cloudflare Dashboard
+# [[d1_databases]]
+# binding       = "DB"
+# database_name = "sub-web-shortlink-db"
+# database_id   = "YOUR_DATABASE_ID_HERE"
+
+[observability]
+enabled = true
+head_sampling_rate = 1

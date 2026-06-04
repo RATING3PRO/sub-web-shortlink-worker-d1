@@ -1,0 +1,19 @@
+{
+  "name": "sub-web-shortlink-worker-d1",
+  "version": "1.0.0",
+  "description": "MyURLs-compatible short link service for sub-web-modify, powered by Cloudflare Workers + D1.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "cf-typegen": "wrangler types"
+  },
+  "dependencies": {
+    "hono": "^4.6.19",
+    "otplib": "^13.3.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250109.0",
+    "typescript": "^5.7.3",
+    "wrangler": "^3.105.1"
+  }
+}
